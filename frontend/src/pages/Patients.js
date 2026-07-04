@@ -79,12 +79,28 @@ const Patients = () => {
                   </div>
                   <div>
                     {!isExpired && (
-                      <button
-                        onClick={() => handleViewRecords(access.patientId._id)}
-                        className="btn btn-primary"
-                      >
-                        View Records
-                      </button>
+                      <div style={{ display: 'flex', gap: '10px' }}>
+                        <button
+                          onClick={() => handleViewRecords(access.patientId._id)}
+                          className="btn btn-primary"
+                        >
+                          View Records
+                        </button>
+                        <button
+                          onClick={() => navigate(`/manage-records/${access.patientId._id}`)}
+                          style={{
+                            padding: '10px 20px',
+                            background: '#10b981',
+                            border: 'none',
+                            borderRadius: '5px',
+                            color: 'white',
+                            fontWeight: '600',
+                            cursor: 'pointer'
+                          }}
+                        >
+                          Manage Records
+                        </button>
+                      </div>
                     )}
                   </div>
                 </div>

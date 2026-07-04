@@ -16,10 +16,10 @@ import Dashboard from './pages/Dashboard';
 import BookAppointment from './pages/BookAppointment';
 import ManageAppointments from './pages/ManageAppointments';
 import AccessControl from './pages/AccessControl';
-import QRCode from './pages/QRCode';
-import QRScanner from './pages/QRScanner';
+import AIChatbot from './pages/AIChatbot';
 import Patients from './pages/Patients';
 import PatientRecords from './pages/PatientRecords';
+import ManageRecords from './pages/ManageRecords';
 
 const AppRoutes = () => {
   const { user, loading } = React.useContext(AuthContext);
@@ -86,11 +86,11 @@ const AppRoutes = () => {
         }
       />
       <Route
-        path="/qr"
+        path="/ai-chatbot"
         element={
-          <PrivateRoute allowedRoles={['patient']}>
+          <PrivateRoute>
             <Navbar />
-            <QRCode />
+            <AIChatbot />
           </PrivateRoute>
         }
       />
@@ -100,15 +100,6 @@ const AppRoutes = () => {
           <PrivateRoute allowedRoles={['doctor']}>
             <Navbar />
             <ManageAppointments />
-          </PrivateRoute>
-        }
-      />
-      <Route
-        path="/qr-scanner"
-        element={
-          <PrivateRoute allowedRoles={['doctor']}>
-            <Navbar />
-            <QRScanner />
           </PrivateRoute>
         }
       />
@@ -127,6 +118,15 @@ const AppRoutes = () => {
           <PrivateRoute allowedRoles={['doctor']}>
             <Navbar />
             <PatientRecords />
+          </PrivateRoute>
+        }
+      />
+      <Route
+        path="/manage-records/:patientId"
+        element={
+          <PrivateRoute allowedRoles={['doctor']}>
+            <Navbar />
+            <ManageRecords />
           </PrivateRoute>
         }
       />

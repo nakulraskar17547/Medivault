@@ -1,6 +1,6 @@
 # MediVault: Smart Medical Records Management System
 
-A secure, blockchain-inspired platform for managing medical records with role-based access control, appointment management, and QR code emergency access.
+A secure, blockchain-inspired platform for managing medical records with role-based access control, appointment management, and AI-powered health assistant.
 
 ## Features
 
@@ -9,7 +9,8 @@ A secure, blockchain-inspired platform for managing medical records with role-ba
 - 📅 Appointment booking and management system
 - 🏥 Patient-doctor appointment workflow (request → approve → complete)
 - ⏱️ Time-based access control for doctor access
-- 📱 QR code generation for quick emergency access
+- 🤖 AI Chatbot powered by Google Gemini for health assistance
+- 💡 AI-generated health insights based on medical records
 - 🔄 Real-time health alerts and notifications
 - 👥 Patient access control management
 
@@ -19,7 +20,7 @@ A secure, blockchain-inspired platform for managing medical records with role-ba
 - **Backend**: Node.js, Express
 - **Database**: MongoDB with Mongoose
 - **Authentication**: JWT (JSON Web Tokens)
-- **QR Code**: qrcode library
+- **AI**: Google Gemini API for intelligent health assistance
 
 ## Setup Instructions
 
@@ -49,8 +50,11 @@ npm run install-all
 MONGODB_URI=mongodb://localhost:27017/medivault
 JWT_SECRET=your-super-secret-jwt-key-change-this-in-production
 PORT=5000
+GEMINI_API_KEY=your-gemini-api-key-here
 ```
 
+   **Get Gemini API Key**: Visit https://makersuite.google.com/app/apikey to get your free API key
+   
    **Note**: For MongoDB Atlas, use: `mongodb+srv://username:password@cluster.mongodb.net/medivault`
 
 4. Start the backend server (from root directory):
@@ -104,14 +108,15 @@ MediVault/
 - View past visits and upcoming appointments
 - Manage access grants for doctors
 - View health alerts and notifications
-- Generate and download QR code for emergency access
+- Chat with AI assistant for health queries
+- Get AI-generated health insights
 
 ### Doctor Features
 - Register/Login via dedicated doctor portal
 - Manage appointment requests (approve/reject)
 - View patient records (with granted access)
 - View patient health summaries
-- Scan patient QR codes for emergency access
+- Chat with AI assistant for medical information
 - View list of patients with granted access
 
 ## License

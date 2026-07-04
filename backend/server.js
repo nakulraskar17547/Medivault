@@ -19,7 +19,7 @@ app.use('/api/auth', require('./routes/auth'));
 app.use('/api/records', require('./routes/records'));
 app.use('/api/appointments', require('./routes/appointments'));
 app.use('/api/access', require('./routes/access'));
-app.use('/api/qr', require('./routes/qr'));
+app.use('/api/chatbot', require('./routes/chatbot'));
 app.use('/api/alerts', require('./routes/alerts'));
 
 // MongoDB Connection
@@ -47,6 +47,8 @@ app.get('/api/health', (req, res) => {
 });
 
 module.exports = app;
+
+
 
 
 

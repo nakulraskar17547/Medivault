@@ -75,13 +75,13 @@ const Navbar = () => {
             }}>
               Access Control
             </Link>
-            <Link to="/qr" style={{ 
+            <Link to="/ai-chatbot" style={{ 
               color: '#4b5563', 
               textDecoration: 'none',
               fontWeight: '500',
               transition: 'color 0.3s'
             }}>
-              QR Code
+              AI Assistant
             </Link>
           </>
         )}
@@ -103,13 +103,13 @@ const Navbar = () => {
             }}>
               Patients
             </Link>
-            <Link to="/qr-scanner" style={{ 
+            <Link to="/ai-chatbot" style={{ 
               color: '#4b5563', 
               textDecoration: 'none',
               fontWeight: '500',
               transition: 'color 0.3s'
             }}>
-              QR Scanner
+              AI Assistant
             </Link>
           </>
         )}

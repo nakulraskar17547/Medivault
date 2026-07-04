@@ -1,0 +1,36 @@
+========================================
+COMMANDS TO PUSH TO GITHUB
+========================================
+
+After creating your repository on GitHub, run these commands:
+
+1. Add GitHub as remote (replace YOUR_USERNAME with your GitHub username):
+   git remote add origin https://github.com/YOUR_USERNAME/medivault.git
+
+2. Rename branch to main:
+   git branch -M main
+
+3. Push to GitHub:
+   git push -u origin main
+
+========================================
+EXAMPLE (if your username is "nakulraskar"):
+========================================
+
+git remote add origin https://github.com/nakulraskar/medivault.git
+git branch -M main
+git push -u origin main
+
+========================================
+AFTER PUSHING:
+========================================
+
+Your project will be live at:
+https://github.com/YOUR_USERNAME/medivault
+
+You can then:
+- Add a description and topics
+- Share the link with others
+- Continue developing and push updates with: git push
+
+========================================
